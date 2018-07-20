@@ -1,5 +1,7 @@
 # jFixer : a Java API for the Exchange Rate Fixer.io Web Services
 
+Want to start from scratch? Read our **[Getting Started Page](https://github.com/lico/jFixer/wiki/Getting-started)**.
+
 ## Whats is jFixer API
 jFixer is a java API that encapsulates the calls to the Fixer.io web services. 
 jFixer relies on the following component: 
