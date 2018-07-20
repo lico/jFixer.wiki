@@ -6,7 +6,7 @@ The most basic usage is the following:
 List<ExchangeRate> rates = fixerApiLoader.getLatest();     
 ```
 
-You can narrow down the list of currencies you want to get:
+You can narrow down the list of currencies you want to get by separating a comma separated string:
 ```java
 List<ExchangeRate> rates = fixerApiLoader.getLatest("USD,JPY,CAD");    
 ```
@@ -17,3 +17,11 @@ List<String> symList = Arrays.asList(new String[] {"CHF", "JPY"});
 List<ExchangeRate> rates = fixerApiLoader.getLatest(arrayListOfCurrencies);
 ```
 
+The API returns a list of ExchangeRate object which basically contain a few methods:
+```java
+rate.getBaseCurrency(); // the base currency, eg: EUR
+rate.getTargetCurrency(); // the target currency, eg: JPY
+rate.getRate(); // a double value of the rate, eg: 1.3547
+rate.getDate(); // the date of the exchange rate in the format, yyyy-MM-dd, eg: 2018-07-22
+rate.getTimestamp(); // a LocalDateTime object that holds the timestamp returned by Fixer.io, that is the date of execution
+```
