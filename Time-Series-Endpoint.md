@@ -10,7 +10,7 @@ where:
 * **startDate** can be a LocalDate or a string object (in format yyyy-MM-dd in this later case)
 * **endDate** can be a LocalDate or a string object (in format yyyy-MM-dd in this later case)
 
-A **FixerException **is thrown in case the dates are invalid or startDate is after endDate.
+A **FixerException** is thrown in case the dates are invalid or startDate is after endDate.
 
 The API returns a list of ExchangeRate object which basically contain a few methods:
 ```java
