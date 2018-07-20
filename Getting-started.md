@@ -1,4 +1,4 @@
-## Instantiating the API
+## Creating the FixerApiLoader object
 
 `FixerApiLoader fixerApiLoader = (baseUrl, accessKey, baseCurrency);`
 
@@ -12,7 +12,13 @@ where **baseUrl** is the URL of Fixer.io web service, can be:
 
 
 ## Supported Symbols Endpoint : Getting the List of Currencies from Fixer.io
-`List<Currency> currencies = fixerApiLoader.getSupportedCurrencies();`
+`
+List<Currency> currencies = fixerApiLoader.getSupportedCurrencies();
+for(Currency currency : currencies) {
+log.debug("{}->{}", currency.getSymbol(), currency.getDisplayName());
+}
+`
+
 
 ## Latest Endpoint : Getting the most recent rates for a currency
 
