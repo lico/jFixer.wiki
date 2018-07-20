@@ -1,4 +1,4 @@
-### Getting the latest exchange rates for your base currency
+It takes 2 lines of code to get the latest exchange rates:
 
 ```java
 FixerApiLoader fixerApiLoader = (baseUrl, accessKey, baseCurrency);    
