@@ -10,6 +10,8 @@ where:
 * **date** can be a LocalDate or a string object (in format yyyy-MM-dd in this later case)
 * **symbols** is a comma separated string (eg: "CHF,JPY") or a list of currency symbols. If symbols is null or emtpy, the method returns all supported currencies.
 
+A **FixerException **is thrown in case the date is invalid.
+
 
 The API returns a list of ExchangeRate object which basically contain a few methods:
 ```java
