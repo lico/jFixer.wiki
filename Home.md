@@ -1,4 +1,4 @@
-# jFixer   A Java API for the Exchange Rate Fixer.io web services
+# jFixer : a Java API for the Exchange Rate Fixer.io Web Services
 
 ## Whats is jFixer API
 jFixer is a java API that encapsulates the calls to the Fixer.io web services. 
