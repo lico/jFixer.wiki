@@ -9,7 +9,8 @@ jFixer relies on the following component:
 
 ## A short introduction to Fixer.io
 Fixer.io provides exchange rates web services in the form of six endpoints:
-* Latest endpoint: returns the exchange rates for a given currency
+* Supported Symbols endpoint : returns a list of currencies supported by Fixer.io
+* Latest endpoint : returns the exchange rates for a given currency
 * Historical endpoint: returns the exchange rates for a given currency AND a given date
 * Time series endpoint: returns a list of exchange rates for a given currency between a start and end date
 * Conversion endpoint: convert an amount from one currency to another
