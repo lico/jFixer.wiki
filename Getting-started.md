@@ -18,7 +18,7 @@ where :
 To get a detailed description of each web service, please read the pages related to the endpoints:
 * [Supported Symbols Endpoint](https://github.com/lico/jFixer/wiki/Supported-Symbols-Endpoint)
 * [Latest Endpoint](https://github.com/lico/jFixer/wiki/Latest-Endpoint)
-* Historical Endpoint
+* [Historical Endpoint](https://github.com/lico/jFixer/wiki/Historical-Endpoint)
 * Time Series Endpoint
 * Fluctuation Endpoint
 * Conversion Endpoint
