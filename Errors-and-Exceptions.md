@@ -1,6 +1,6 @@
 The Fixer.io returns a list of [error codes](https://fixer.io/documentation#errors) in case of invalid input data or other situations. 
 
-jFixer wraps these errors into a **FixerException **object. 
+jFixer wraps these errors into a **FixerException** object. 
 
 Example
 
