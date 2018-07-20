@@ -1,8 +1,8 @@
 ### Getting the latest exchange rates for your base currency
 
 `
-FixerApiLoader fixerApiLoader = (baseUrl, accessKey, baseCurrency);
-
+FixerApiLoader fixerApiLoader = (baseUrl, accessKey, baseCurrency);`
+`
 List<ExchangeRate> rates = fixerApiLoader.getLatest();
 `
 
