@@ -1,0 +1,1 @@
+jFixer is a Java API that encapsulates interactions with the Fixer.io exchange rates API.
