@@ -1,8 +1,8 @@
 ### Getting the latest exchange rates for your base currency
 
-`FixerApiLoader fixerApiLoader = (baseUrl, accessKey, baseCurrency);`
+`FixerApiLoader fixerApiLoader = (baseUrl, accessKey, baseCurrency);
 
-`List<ExchangeRate> rates = fixerApiLoader.getLatest();`
+List<ExchangeRate> rates = fixerApiLoader.getLatest();`
 
 where **baseUrl** is the URL of Fixer.io web service, can be:
 * http://data.fixer.io/api/
