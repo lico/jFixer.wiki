@@ -17,6 +17,8 @@ List<String> symList = Arrays.asList(new String[] {"CHF", "JPY"});
 List<ExchangeRate> rates = fixerApiLoader.getLatest(arrayListOfCurrencies);
 ```
 
+If symbols is null or emtpy, the method returns all supported currencies.
+
 The API returns a list of ExchangeRate object which basically contain a few methods:
 ```java
 rate.getBaseCurrency(); // the base currency, eg: EUR
