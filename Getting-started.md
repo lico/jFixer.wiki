@@ -1,6 +1,7 @@
 ## Instantiating the API
 
 `FixerApiLoader fixerApiLoader = (baseUrl, accessKey, baseCurrency);`
+
 where **baseUrl** is the URL of Fixer.io web service, can be:
 * http://data.fixer.io/api/
 * or, https://data.fixer.io/api/
