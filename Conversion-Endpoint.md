@@ -11,4 +11,4 @@ where:
 * **targetCurrency** is a 3-digits symbol of a supported currency
 * **amount** is a double value
 
-A **FixerException ** is thrown in case of error.
+A **FixerException** is thrown in case of error.
