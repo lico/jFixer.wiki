@@ -1,4 +1,4 @@
-## Getting the latest exchange rates for your base currency
+### Getting the latest exchange rates for your base currency
 
 `
 FixerApiLoader fixerApiLoader = (baseUrl, accessKey, baseCurrency);
