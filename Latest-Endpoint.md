@@ -1,4 +1,4 @@
-## Getting the most recent rates for a currency
+### Getting the most recent rates for a currency
 
 The most basic usage is the following:
 
