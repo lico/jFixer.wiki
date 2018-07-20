@@ -2,6 +2,7 @@
 
 `
 FixerApiLoader fixerApiLoader = (baseUrl, accessKey, baseCurrency);
+
 List<ExchangeRate> rates = fixerApiLoader.getLatest();
 `
 
