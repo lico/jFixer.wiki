@@ -21,6 +21,6 @@ To get a detailed description of each web service, please read the pages related
 * [Historical Endpoint](https://github.com/lico/jFixer/wiki/Historical-Endpoint)
 * [Time-Series Endpoint](https://github.com/lico/jFixer/wiki/Time-Series-Endpoint)
 * Fluctuation Endpoint
-* Conversion Endpoint
+* [Conversion Endpoint](https://github.com/lico/jFixer/wiki/Conversion-Endpoint)
 
 Also, you can read the [documentation](https://fixer.io/documentation) at Fixer.io.
