@@ -15,8 +15,6 @@ where :
 
 * **baseCurrency** is the base currency that will serve to calculations
 
-This code gets a list of the latest exchange rates for your base currency.
-
 To get a detailed description of each web service, please read the pages related to the endpoints:
 * Supported Symbols Endpoint
 * Latest Endpoint
