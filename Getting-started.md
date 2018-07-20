@@ -7,13 +7,13 @@ List<ExchangeRate> rates = fixerApiLoader.getLatest();
 
 where : 
 
-**baseUrl** is the URL of Fixer.io web service. Depending on your subscription plan, this can be one of the following:
-* http://data.fixer.io/api/
-* or, https://data.fixer.io/api/
+* **baseUrl** is the URL of Fixer.io web service. Depending on your subscription plan, this can be one of the following:
+** http://data.fixer.io/api/
+** or, https://data.fixer.io/api/
 
-**accessKey** is the unique identification key of your Fixer.io account
+* **accessKey** is the unique identification key of your Fixer.io account
 
-**baseCurrency** is the base currency that will serve to calculations
+* **baseCurrency** is the base currency that will serve to calculations
 
 This code gets a list of the latest exchange rates for your base currency.
 
