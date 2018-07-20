@@ -1,5 +1,11 @@
 # jFixer   A Java API for the Exchange Rate Fixer.io web services
 
+## Whats is jFixer API
+jFixer is a java API that encapsulates the calls to the Fixer.io web services. 
+jFixer relies on the following component: 
+* [Apache HTTP Component](https://hc.apache.org/httpcomponents-client-ga/) for the call to the API
+* [FasterXML](https://github.com/FasterXML) for the parsing of the JSON response
+* [Wiremock](http://wiremock.org/) for the tests of the HTTP calls
 
 ## A short introduction to Fixer.io
 Fixer.io provides exchange rates web services in the form of six endpoints:
@@ -13,9 +19,4 @@ Prior to calling the endpoints, you need to get an access key from Fixer.io. You
 
 Please visit [Fixer.io](https://fixer.io/) for more information, especially the [documentation](https://fixer.io/documentation) about the endpoints.
 
-## Whats is jFixer API
-jFixer is a java API that encapsulates the calls to the Fixer.io web services. 
-jFixer relies on the following component: 
-* [Apache HTTP Component](https://hc.apache.org/httpcomponents-client-ga/) for the call to the API
-* [FasterXML](https://github.com/FasterXML) for the parsing of the JSON response
-* [Wiremock](http://wiremock.org/) for the tests of the HTTP calls
+
