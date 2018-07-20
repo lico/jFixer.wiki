@@ -3,6 +3,7 @@
 The following returns the variations of the base currency compared to CHF in May 2018:
 
 ```java
+FixerApiLoader fixerApiLoader = (baseUrl, accessKey, baseCurrency);    
 List<ExchangeRate> rates = fixerApiLoader.getFluctuations("2018-05-01", "2018-05-31", "CHF");     
 ```
 
