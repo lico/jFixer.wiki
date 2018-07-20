@@ -1,6 +1,9 @@
-## Creating the FixerApiLoader object
+## Getting the latest exchange rates for your base currency
 
-`FixerApiLoader fixerApiLoader = (baseUrl, accessKey, baseCurrency);`
+`
+FixerApiLoader fixerApiLoader = (baseUrl, accessKey, baseCurrency);
+List<ExchangeRate> rates = fixerApiLoader.getLatest();
+`
 
 where **baseUrl** is the URL of Fixer.io web service, can be:
 * http://data.fixer.io/api/
@@ -10,24 +13,12 @@ where **baseUrl** is the URL of Fixer.io web service, can be:
 
 **baseCurrency** is the base currency that will serve to calculations
 
+This code gets a list of the latest exchange rates for your base currency.
 
-## Supported Symbols Endpoint : Getting the List of Currencies from Fixer.io
-`
-List<Currency> currencies = fixerApiLoader.getSupportedCurrencies();
-for(Currency currency : currencies) {
-log.debug("{}->{}", currency.getSymbol(), currency.getDisplayName());
-}
-`
-
-
-## Latest Endpoint : Getting the most recent rates for a currency
-
-`List<ExchangeRate> rates = fixerApiLoader.getLatest();`
-`or`
-`List<ExchangeRate> rates = fixerApiLoader.getLatest("USD,JPY,CAD");`
-`or`
-`List<ExchangeRate> rates = fixerApiLoader.getLatest(arrayListOfCurrencies);`
-
-
-
-
+To get a detailed description of each web service, please read the pages related to the endpoints:
+* Supported Symbols Endpoint
+* Latest Endpoint
+* Historical Endpoint
+* Time Series Endpoint
+* Fluctuation Endpoint
+* Conversion Endpoint
