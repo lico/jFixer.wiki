@@ -3,6 +3,7 @@
 The most basic usage is the following:
 
 ```java
+FixerApiLoader fixerApiLoader = (baseUrl, accessKey, baseCurrency);    
 List<ExchangeRate> rates = fixerApiLoader.getLatest();     
 ```
 
