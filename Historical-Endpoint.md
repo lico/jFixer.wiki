@@ -22,3 +22,20 @@ rate.getRate(); // a double value of the rate, eg: 1.3547
 rate.getDate(); // the date of the exchange rate in the format, yyyy-MM-dd, eg: 2018-07-22
 rate.getTimestamp(); // a LocalDateTime object that holds the timestamp returned by Fixer.io, that is the date of execution
 ```
+
+### References
+Below are all methods for the Endpoint Latest:
+```java  
+// Get latest rates for the specified date, all supported currencies and the default base currency
+List<ExchangeRate> rates = fixerApiLoader.getHistorical(String date);
+// Get latest rates for the specified date, the specified string of supported currencies and the default base currency
+List<ExchangeRate> rates = fixerApiLoader.getHistorical(String date, String stringOfCurrencies);
+// Get latest rates for the specified date, the specified string of supported currencies and the specified base currency
+List<ExchangeRate> rates = fixerApiLoader.getHistorical(String date, String stringOfCurrencies, String baseCurrency);
+// Get latest rates for the specified date, all supported currencies and the default base currency
+List<ExchangeRate> rates = fixerApiLoader.getHistorical(LocalDate date);
+// Get latest rates for the specified date, the specified list of supported currencies and the default base currency
+List<ExchangeRate> rates = fixerApiLoader.getHistorical(LocalDate date, List<String> listOfCurrencies);
+// Get latest rates for the specified date, the specified list of supported currencies and the specified base currency
+List<ExchangeRate> rates = fixerApiLoader.getHistorical(LocalDate date, List<String> listOfCurrencies, String baseCurrency);
+```
