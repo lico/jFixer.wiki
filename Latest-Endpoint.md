@@ -35,11 +35,11 @@ Below are all methods for the Endpoint Latest:
 // Get latest rates for all supported currencies and for the default base currency
 List<ExchangeRate> rates = fixerApiLoader.getLatest();
 // Get latest rates for the provided list of supported currencies and for the default base currency
-List<ExchangeRate> rates = fixerApiLoader.getLatest(listOfCurrencies);
+List<ExchangeRate> rates = fixerApiLoader.getLatest(List<String> listOfCurrencies);
 // Get latest rates for the provided comma separated string of supported currencies and for the default base currency
-List<ExchangeRate> rates = fixerApiLoader.getLatest(stringOfCurrencies);
+List<ExchangeRate> rates = fixerApiLoader.getLatest(String stringOfCurrencies);
 // Get latest rates for the provided list of supported currencies and for the provided base currency
-List<ExchangeRate> rates = fixerApiLoader.getLatest(listOfCurrencies, baseCurrency);
+List<ExchangeRate> rates = fixerApiLoader.getLatest(List<String> listOfCurrencies, String baseCurrency);
 // Get latest rates for the provided comma separated string of supported currencies and for the provided base currency
-List<ExchangeRate> rates = fixerApiLoader.getLatest(stringOfCurrencies, baseCurrency);
+List<ExchangeRate> rates = fixerApiLoader.getLatest(String stringOfCurrencies, String baseCurrency);
 ```
