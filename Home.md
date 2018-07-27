@@ -9,6 +9,8 @@ jFixer relies on the following component:
 * [FasterXML](https://github.com/FasterXML) for the parsing of the JSON response
 * [Wiremock](http://wiremock.org/) for the tests of the HTTP calls
 
+Please read the [general guidelines](https://github.com/lico/jFixer/wiki/General-guidelines) of development of jFixer.
+
 ## A short introduction to Fixer.io
 Fixer.io provides exchange rates web services in the form of six endpoints:
 * Supported Symbols endpoint : returns a list of currencies supported by Fixer.io
